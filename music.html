@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sauman Das — Music</title>
+  <meta name="description" content="Music portfolio of Sauman Das — Penn Masala, live performances, and original productions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .nav-links a.active { color: var(--accent-warm); }
+
+    /* === PHOTO HERO === */
+    .music-photo-hero {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+      aspect-ratio: 3 / 2;
+      background: #0a0a08;
+    }
+
+    .music-photo-hero img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      display: block;
+    }
+
+    .music-photo-hero .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.55) 0%, transparent 50%);
+    }
+
+    .music-photo-hero .hero-overlay-text {
+      position: absolute;
+      bottom: 2rem;
+      left: 2rem;
+      color: white;
+    }
+
+    .music-photo-hero .hero-overlay-text .hero-tag {
+      color: var(--accent-warm);
+      margin-bottom: 0.5rem;
+    }
+
+    .music-photo-hero .hero-overlay-text h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      color: white;
+      margin-bottom: 0;
+    }
+
+    /* === VIDEO GRID === */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .video-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+
+    .video-card:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+
+    .video-card .video-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+    }
+
+    .video-card .video-wrap iframe,
+    .video-card .video-wrap video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    .video-card .video-meta {
+      padding: 0.9rem 1.1rem;
+    }
+
+    .video-card .video-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-warm);
+      margin-bottom: 0.25rem;
+    }
+
+    .video-card .video-title {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+
+    /* === INSTAGRAM GRID === */
+    .reel-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .reel-grid .instagram-media {
+      margin: 0 !important;
+      min-width: unset !important;
+      width: 100% !important;
+      border-radius: var(--radius) !important;
+    }
+
+    /* === LOCAL VIDEO === */
+    .local-video-wrap {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .local-video-wrap video {
+      width: 100%;
+      display: block;
+      max-height: 520px;
+      background: #000;
+    }
+
+    .local-video-meta {
+      padding: 1rem 1.25rem;
+    }
+
+    .local-video-meta .video-label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-warm);
+      margin-bottom: 0.25rem;
+    }
+
+    .local-video-meta .video-title {
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .local-video-meta p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 0.3rem;
+    }
+
+    @media (max-width: 640px) {
+      .video-grid { grid-template-columns: 1fr; }
+      .reel-grid { grid-template-columns: 1fr; }
+      .music-photo-hero { height: 280px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">S. Das</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Work</a></li>
+      <li><a href="music.html" class="active">Music</a></li>
+      <li><a href="mailto:your@email.com">Contact</a></li>
+      <li>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="toggle-icon" id="toggleIcon">☀️</span>
+          <div class="toggle-track"><div class="toggle-thumb"></div></div>
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- PHOTO HERO -->
+    <section class="hero music-hero" style="padding-bottom:0;">
+      <div class="music-photo-hero">
+        <!-- Save your performance photo as photo.jpg in this folder -->
+        <img src="photo.jpg" alt="Sauman Das performing on stage" />
+        <div class="hero-overlay"></div>
+        <div class="hero-overlay-text">
+          <span class="hero-tag">Music</span>
+          <h1>On Stage &amp; In Studio</h1>
+        </div>
+      </div>
+      <p style="color:var(--text-muted);font-size:1rem;line-height:1.7;margin-bottom:1.5rem;">
+        President of <strong style="color:var(--text);">Penn Masala</strong> — Penn's premier South Asian a cappella group.
+        I perform, arrange, and produce music blending Bollywood, classical Indian, and contemporary sounds.
+      </p>
+      <div class="hero-links">
+        <a href="https://www.youtube.com/@pennmasala" class="btn btn-primary" target="_blank">YouTube ↗</a>
+        <a href="https://www.instagram.com/pennmasala/" class="btn btn-ghost" target="_blank">Instagram ↗</a>
+      </div>
+    </section>
+
+    <!-- LIVE PERFORMANCE VIDEO -->
+    <section id="live">
+      <div class="section-header">
+        <h2>Live Performance</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="local-video-wrap">
+        <video controls preload="metadata" poster="">
+          <source src="dhoom.mov" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div class="local-video-meta">
+          <div class="video-label">Penn Masala</div>
+          <div class="video-title">Dhoom</div>
+          <p>Live performance</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- YOUTUBE VIDEOS -->
+    <section id="videos">
+      <div class="section-header">
+        <h2>Videos</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="video-grid">
+
+        <div class="video-card">
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/rHZLWneh9yc"
+              title="YouTube video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-meta">
+            <div class="video-label">Penn Masala</div>
+            <div class="video-title">Add title here</div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/KE4NIvshSXI"
+              title="YouTube video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-meta">
+            <div class="video-label">Penn Masala</div>
+            <div class="video-title">Add title here</div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/CU7hsMh3fqg"
+              title="YouTube video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-meta">
+            <div class="video-label">Penn Masala</div>
+            <div class="video-title">Add title here</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INSTAGRAM REELS -->
+    <section id="reels">
+      <div class="section-header">
+        <h2>Reels</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="reel-grid">
+
+        <blockquote
+          class="instagram-media"
+          data-instgrm-captioned
+          data-instgrm-permalink="https://www.instagram.com/reel/DSstuiBjObV/?utm_source=ig_embed"
+          data-instgrm-version="14"
+          style="background:#fff;border:0;border-radius:12px;box-shadow:0 0 1px 0 rgba(0,0,0,.5),0 1px 10px 0 rgba(0,0,0,.15);margin:0;padding:0;width:100%;">
+        </blockquote>
+
+        <blockquote
+          class="instagram-media"
+          data-instgrm-captioned
+          data-instgrm-permalink="https://www.instagram.com/reel/DH7wHfvu76V/?utm_source=ig_embed"
+          data-instgrm-version="14"
+          style="background:#fff;border:0;border-radius:12px;box-shadow:0 0 1px 0 rgba(0,0,0,.5),0 1px 10px 0 rgba(0,0,0,.15);margin:0;padding:0;width:100%;">
+        </blockquote>
+
+      </div>
+      <script async src="//www.instagram.com/embed.js"></script>
+    </section>
+
+    <!-- INFLUENCES -->
+    <section id="influences">
+      <div class="section-header">
+        <h2>Influences</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="influence-grid">
+        <div class="influence-card">
+          <div class="emoji">🎸</div>
+          <h4>Artist / Genre</h4>
+          <p>One line on how they shaped your sound</p>
+        </div>
+        <div class="influence-card">
+          <div class="emoji">🎹</div>
+          <h4>Artist / Genre</h4>
+          <p>One line on how they shaped your sound</p>
+        </div>
+        <div class="influence-card">
+          <div class="emoji">🥁</div>
+          <h4>Artist / Genre</h4>
+          <p>One line on how they shaped your sound</p>
+        </div>
+        <div class="influence-card">
+          <div class="emoji">🎷</div>
+          <h4>Artist / Genre</h4>
+          <p>One line on how they shaped your sound</p>
+        </div>
+        <div class="influence-card">
+          <div class="emoji">🎻</div>
+          <h4>Artist / Genre</h4>
+          <p>One line on how they shaped your sound</p>
+        </div>
+        <div class="influence-card">
+          <div class="emoji">🎤</div>
+          <h4>Artist / Genre</h4>
+          <p>One line on how they shaped your sound</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Built with plain HTML &amp; CSS · <a href="https://github.com/yourusername/yourusername.github.io">View source</a></p>
+  </footer>
+
+  <script src="theme.js"></script>
+</body>
+</html>

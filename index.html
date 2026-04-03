@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sauman Das — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Sauman Das — academic work, projects, and experience." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">S. Das</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Work</a></li>
+      <li><a href="music.html">Music</a></li>
+      <li><a href="mailto:your@email.com">Contact</a></li>
+      <li>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="toggle-icon" id="toggleIcon">☀️</span>
+          <div class="toggle-track"><div class="toggle-thumb"></div></div>
+        </button>
+      </li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <span class="hero-tag">Portfolio</span>
+      <h1>Sauman Das</h1>
+      <p>
+        Dual-degree student at the University of Pennsylvania studying Economics
+        at Wharton and Computer Science at Penn Engineering, through the Jerome
+        Fisher M&amp;T Program. Interested in machine learning, finance, and
+        building at the intersection of technology and markets.
+      </p>
+      <div class="hero-links">
+        <a href="mailto:your@email.com" class="btn btn-primary">Get in touch</a>
+        <a href="resume.pdf" class="btn btn-ghost" target="_blank">Resume ↗</a>
+        <a href="https://github.com/yourusername" class="btn btn-ghost" target="_blank">GitHub ↗</a>
+        <a href="https://linkedin.com/in/yourusername" class="btn btn-ghost" target="_blank">LinkedIn ↗</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-header">
+        <h2>About</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a sophomore at Penn in the Jerome Fisher Management &amp; Technology
+            Program, pursuing dual degrees in Economics (Wharton) and Computer Science
+            (SEAS). My work spans machine learning research, software engineering, and
+            quantitative finance.
+          </p>
+          <p>
+            I've conducted AI research at UC Irvine School of Medicine, the U.S. Naval
+            Research Laboratory, and George Mason University, and interned in private
+            equity and software engineering. Outside of work, I lead Penn Masala and
+            invest through Wharton's quantitative trading group.
+          </p>
+        </div>
+        <div class="about-facts">
+          <div class="fact">
+            <div class="fact-label">Program</div>
+            <div class="fact-value">Jerome Fisher M&amp;T</div>
+          </div>
+          <div class="fact">
+            <div class="fact-label">Degrees</div>
+            <div class="fact-value">BS Economics · BS Computer Science</div>
+          </div>
+          <div class="fact">
+            <div class="fact-label">Expected Graduation</div>
+            <div class="fact-value">June 2027</div>
+          </div>
+          <div class="fact">
+            <div class="fact-label">Based in</div>
+            <div class="fact-value">Philadelphia, PA</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="section-header">
+        <h2>Experience</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="exp-list">
+
+        <div class="exp-item">
+          <div>
+            <div class="exp-role">Fellow</div>
+            <div class="exp-org">Telora</div>
+          </div>
+          <div class="exp-date">May 2025 – Aug 2025</div>
+          <div class="exp-desc">Miami, Florida · On-site</div>
+        </div>
+
+        <div class="exp-item">
+          <div>
+            <div class="exp-role">Private Equity Analyst Intern</div>
+            <div class="exp-org">Vast Hill Partners</div>
+          </div>
+          <div class="exp-date">Oct 2024 – Jan 2025</div>
+          <div class="exp-desc">
+            Worked with the Managing Partner to source high quality middle-market businesses.
+            Assisted with transaction execution by analyzing company financial statements and
+            crafting deal memos. Philadelphia, PA.
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div>
+            <div class="exp-role">Software Engineer Intern</div>
+            <div class="exp-org">Roam</div>
+          </div>
+          <div class="exp-date">Jun 2024 – Aug 2024</div>
+          <div class="exp-desc">Software engineering internship, 3 months.</div>
+        </div>
+
+        <div class="exp-item">
+          <div>
+            <div class="exp-role">Research Intern</div>
+            <div class="exp-org">UC Irvine School of Medicine</div>
+          </div>
+          <div class="exp-date">Mar 2022 – Sep 2022</div>
+          <div class="exp-desc">
+            Conducted brain tumor and MRI research under Dr. Peter Chang, Director of
+            the Center for AI in Diagnostic Medicine (CAIDM). Irvine, California.
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div>
+            <div class="exp-role">Machine Learning Researcher</div>
+            <div class="exp-org">U.S. Naval Research Laboratory</div>
+          </div>
+          <div class="exp-date">Jun 2022 – Aug 2022</div>
+          <div class="exp-desc">Machine learning research internship. Washington DC–Baltimore Area.</div>
+        </div>
+
+        <div class="exp-item">
+          <div>
+            <div class="exp-role">Student Research Intern</div>
+            <div class="exp-org">George Mason University</div>
+          </div>
+          <div class="exp-date">Mar 2022 – Sep 2022</div>
+          <div class="exp-desc">Research internship, Fairfax County, Virginia.</div>
+        </div>
+
+        <div class="exp-item">
+          <div>
+            <div class="exp-role">Research Intern</div>
+            <div class="exp-org">George Mason University — College of Science</div>
+          </div>
+          <div class="exp-date">Jul 2021 – Aug 2021</div>
+          <div class="exp-desc">
+            Worked under Dr. Fatah Kashanchi researching COVID-19 and its impact on
+            the Central Nervous System. Fairfax County, Virginia.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="section-header">
+        <h2>Projects</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="card-grid">
+
+        <div class="card">
+          <div class="card-label">Research</div>
+          <h3>Project Title One</h3>
+          <p>Short description of the project — what problem it solves, what you built, and any notable outcomes or recognition.</p>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Research</span>
+          </div>
+          <div style="margin-top:1rem;">
+            <a href="#" class="btn btn-ghost" style="font-size:0.8rem;padding:0.45rem 1rem;">View Project ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Engineering</div>
+          <h3>Project Title Two</h3>
+          <p>Description of a technical project — the stack, the challenge, how you approached it and what you learned.</p>
+          <div class="tag-list">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">PostgreSQL</span>
+          </div>
+          <div style="margin-top:1rem;">
+            <a href="#" class="btn btn-ghost" style="font-size:0.8rem;padding:0.45rem 1rem;">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Quantitative Finance</div>
+          <h3>WITG QIS Strategy</h3>
+          <p>Quantitative investment strategy developed as part of the Wharton Investment Trading Group's QIS team.</p>
+          <div class="tag-list">
+            <span class="tag">Python</span>
+            <span class="tag">Quantitative Finance</span>
+          </div>
+          <div style="margin-top:1rem;">
+            <a href="#" class="btn btn-ghost" style="font-size:0.8rem;padding:0.45rem 1rem;">View ↗</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Hackathon</div>
+          <h3>Project Title Four</h3>
+          <p>A hackathon or competition project — event name, teammates, what you built in the time constraint.</p>
+          <div class="tag-list">
+            <span class="tag">Add tags</span>
+          </div>
+          <div style="margin-top:1rem;">
+            <a href="#" class="btn btn-ghost" style="font-size:0.8rem;padding:0.45rem 1rem;">Demo ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <div class="section-header">
+        <h2>Education</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="exp-list">
+
+        <div class="exp-item">
+          <div>
+            <div class="exp-role">BS Economics · BS Computer Science</div>
+            <div class="exp-org">The Wharton School &amp; Penn Engineering, University of Pennsylvania</div>
+          </div>
+          <div class="exp-date">Aug 2023 – Jun 2027</div>
+          <div class="exp-desc">
+            Jerome Fisher M&amp;T Program · 2025 Neo Scholar Finalist · Wharton Investment
+            Trading Group QIS Team · Research Group @ MLR · Penn Masala (President)
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div>
+            <div class="exp-role">High School Diploma — Computer Science</div>
+            <div class="exp-org">Thomas Jefferson High School for Science and Technology</div>
+          </div>
+          <div class="exp-date">Sep 2019 – Jun 2023</div>
+          <div class="exp-desc">
+            Machine Learning Club (Captain) · Intermediate Computer Team (Co-Captain) ·
+            Varsity Math Team (Member and Travel Contest Representative)
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Built with plain HTML &amp; CSS · <a href="https://github.com/yourusername/yourusername.github.io">View source</a></p>
+  </footer>
+
+  <script src="theme.js"></script>
+</body>
+</html>
