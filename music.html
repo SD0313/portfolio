@@ -127,46 +127,7 @@
       border-radius: var(--radius) !important;
     }
 
-    /* === LOCAL VIDEO === */
-    .local-video-wrap {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
-
-    .local-video-wrap video {
-      width: 100%;
-      display: block;
-      max-height: 520px;
-      background: #000;
-    }
-
-    .local-video-meta {
-      padding: 1rem 1.25rem;
-    }
-
-    .local-video-meta .video-label {
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--accent-warm);
-      margin-bottom: 0.25rem;
-    }
-
-    .local-video-meta .video-title {
-      font-weight: 600;
-      font-size: 1rem;
-    }
-
-    .local-video-meta p {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      margin-top: 0.3rem;
-    }
-
-    @media (max-width: 640px) {
+@media (max-width: 640px) {
       .video-grid { grid-template-columns: 1fr; }
       .reel-grid { grid-template-columns: 1fr; }
       .music-photo-hero { height: 280px; }
@@ -210,25 +171,6 @@
       <div class="hero-links">
         <a href="https://www.youtube.com/@pennmasala" class="btn btn-primary" target="_blank">YouTube ↗</a>
         <a href="https://www.instagram.com/pennmasala/" class="btn btn-ghost" target="_blank">Instagram ↗</a>
-      </div>
-    </section>
-
-    <!-- LIVE PERFORMANCE VIDEO -->
-    <section id="live">
-      <div class="section-header">
-        <h2>Live Performance</h2>
-        <div class="section-line"></div>
-      </div>
-      <div class="local-video-wrap">
-        <video controls preload="metadata" poster="">
-          <source src="dhoom.mov" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-        <div class="local-video-meta">
-          <div class="video-label">Penn Masala</div>
-          <div class="video-title">Dhoom</div>
-          <p>Live performance</p>
-        </div>
       </div>
     </section>
 
@@ -282,6 +224,47 @@
           <div class="video-meta">
             <div class="video-label">Penn Masala</div>
             <div class="video-title">Add title here</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LIVE PERFORMANCE VIDEOS -->
+    <section id="live">
+      <div class="section-header">
+        <h2>Live Performance</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="video-grid">
+
+        <div class="video-card">
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/yxjsV2TklOY"
+              title="Dhoom / Talk Dirty - Penn Masala Live Performance"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-meta">
+            <div class="video-label">Penn Masala</div>
+            <div class="video-title">Dhoom / Talk Dirty — Spring Show 2025</div>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/cUoclLAYvLM"
+              title="Penn Masala Live Performance"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="video-meta">
+            <div class="video-label">Penn Masala</div>
+            <div class="video-title">Live Performance</div>
           </div>
         </div>
 
